@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.6.0
+  version: 0.7.1
 
 package:
   name: xpustat
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/x/xpustat/xpustat-${{ version }}.tar.gz
-  sha256: ffbbebdbd4a4acdb472a4e96584b23ad867931b1ead598409132c15b9f9ee1c7
+  sha256: 837794877ba0b4dc12346c4cb44b36a370745456a4cbfd50d5d7be0918b51aa2
 
 build:
   noarch: python
@@ -46,9 +46,9 @@ about:
   homepage: https://github.com/Bekhouche/xpustat
   license: MIT
   license_file: LICENSE
-  summary: A unified stat tool for NVIDIA, AMD, Intel, Huawei, Hygon, Cambricon, Moore Threads, Apple Silicon, AWS Neuron, Google TPU, Tenstorrent, Rebellions and FuriosaAI accelerators, with the host CPU
+  summary: A unified stat tool for NVIDIA, AMD, Intel, Huawei, Hygon, Cambricon, Moore Threads, Apple Silicon, AWS Neuron, Google TPU, Tenstorrent, NVIDIA Jetson, Rebellions and FuriosaAI accelerators, with the host CPU
   repository: https://github.com/Bekhouche/xpustat
-  documentation: https://github.com/Bekhouche/xpustat/tree/main/docs
+  documentation: https://salah.bekhouche.com/xpustat/
 
 extra:
   recipe-maintainers:
